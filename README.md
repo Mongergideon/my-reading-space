@@ -41,7 +41,7 @@ Students visit the site, pick a course, choose a topic section and difficulty le
 Place the project inside your XAMPP `htdocs` folder:
 
 ```bash
-git clone https://github.com/your-username/monger-reading-space.git C:/xampp/htdocs/my-reading-space
+git clone https://github.com/Mongergideon/my-reading-space.git C:/xampp/htdocs/my-reading-space
 cd C:/xampp/htdocs/my-reading-space
 ```
 
@@ -346,6 +346,6 @@ my-reading-space/
 
 ## License
 
-MIT License — free to use, modify, and distribute.
+**Academic & Non-Commercial License** — free for students to use and study with, but commercial use or resale is strictly prohibited. See the `LICENSE` file for full details.
 
 Built by Monger Gideon — [mongergideontech.space](https://mongergideontech.space)

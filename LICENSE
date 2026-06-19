@@ -1,21 +1,63 @@
-MIT License
+# MONGER READING SPACE - ACADEMIC & NON-COMMERCIAL LICENSE AGREEMENT
 
-Copyright (c) 2026 Monger Gideon (mongergideontech.space)
+**Version 1.0, June 2026**
+**Copyright (c) 2026 Monger Gideon (mongergideontech.space)**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## PREAMBLE
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+The Monger Reading Space platform ("The Software") was created by Monger Gideon to provide a free, accessible, and high-quality educational tool for university students. The goal of this project is to democratize access to practice materials and enhance the learning experience of students everywhere. 
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+To ensure that this project remains free and accessible to its intended audience, while simultaneously protecting the intellectual property of the creator, this custom Academic & Non-Commercial License ("The License") has been established. 
+
+By downloading, copying, installing, modifying, or using The Software in any capacity, you (the "Licensee") agree to be bound by the terms and conditions set forth in this License Agreement.
+
+---
+
+## 1. GRANT OF LICENSE
+
+Subject to the terms and conditions of this License, Monger Gideon ("The Licensor") hereby grants you a worldwide, royalty-free, non-exclusive, revocable license to:
+
+**1.1 Use:** You may install, run, and use The Software for personal, educational, and academic purposes completely free of charge.
+**1.2 Modify:** You may modify the source code of The Software to suit your personal study needs, add new features, or integrate your own course materials.
+**1.3 Distribute (Non-Commercial):** You may share exact copies or modified versions of The Software with other students, study groups, or academic institutions, provided that no fee is charged for the software or the service.
+
+## 2. RESTRICTIONS AND LIMITATIONS
+
+Your rights to use, modify, and distribute The Software are strictly subject to the following limitations:
+
+**2.1 No Commercial Use:** You may NOT use The Software for any commercial purposes. You may not sell, lease, rent, or distribute The Software for financial gain. You may not host The Software behind a paywall, charge subscription fees to users, or use The Software to drive revenue through advertisements.
+**2.2 Academic Integrity:** The Software is provided as a study aid. It must not be used to facilitate cheating, academic dishonesty, or the unauthorized distribution of copyrighted university examination papers. The Licensor does not endorse the use of this tool for malicious academic purposes.
+**2.3 Attribution Required:** Any distributed copy of The Software, whether modified or unmodified, MUST retain this entire License file. You must give appropriate credit to Monger Gideon, provide a link to the original creator's website (https://mongergideontech.space), and indicate if any changes were made. You may not suggest that the Licensor endorses you or your specific use of The Software.
+
+## 3. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+**3.1 Creator Rights:** Monger Gideon retains all original copyright, title, and intellectual property rights in and to The Software, its architecture, its design, and its original source code.
+**3.2 User Content:** Any questions, course materials, or data inputted into The Software by the Licensee remain the property of the Licensee or their respective copyright holders. The Licensor claims no ownership over external study materials loaded into the platform.
+
+## 4. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. 
+
+**4.1 Functionality:** The Licensor makes no guarantees regarding the accuracy, reliability, or completeness of the platform or the AI-generated questions it may contain.
+**4.2 Security & Data:** The Licensor does not warrant that The Software will be free from bugs, security vulnerabilities, or data loss. The Licensee assumes all responsibility for data backups.
+**4.3 Academic Success:** The Licensor makes no guarantees that using The Software will result in improved academic performance, passing grades, or exam success.
+
+## 5. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE LICENSOR, MONGER GIDEON, BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+This includes, but is not limited to:
+- Loss of data, study materials, or user progress.
+- Academic penalties or disciplinary actions resulting from the misuse of the platform.
+- Server costs, hosting fees, or damages incurred by attempting to deploy The Software.
+
+## 6. TERMINATION
+
+This License and the rights granted hereunder will terminate automatically if you fail to comply with any of the terms outlined in this document (e.g., if you attempt to sell the software). Upon termination, you must immediately cease all use of The Software and destroy all copies in your possession.
+
+## 7. AMENDMENTS
+
+The Licensor reserves the right to update or modify this License for future versions of The Software. However, any version of The Software downloaded under this specific License version will remain governed by these terms.
+
+---
+*End of License Agreement.*
